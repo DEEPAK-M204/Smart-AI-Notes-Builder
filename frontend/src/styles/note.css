@@ -1,0 +1,418 @@
+/* ===========================
+   NOTE DETAIL PAGE
+=========================== */
+
+.note-page{
+    min-height:100vh;
+    background:#F4F7FB;
+    padding:40px 20px;
+}
+
+.note-container{
+    max-width:1100px;
+    margin:auto;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.note-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.back-button{
+    background:#fff;
+    border:none;
+    border-radius:12px;
+    padding:12px 20px;
+    cursor:pointer;
+    font-weight:600;
+    box-shadow:0 8px 20px rgba(0,0,0,.05);
+    transition:.3s;
+}
+
+.back-button:hover{
+    transform:translateY(-2px);
+}
+
+.note-title h1{
+    font-size:34px;
+    color:#1E293B;
+    margin-bottom:6px;
+}
+
+.note-title small{
+    color:#64748B;
+}
+
+/* ===========================
+   IMAGE
+=========================== */
+
+.note-image{
+    margin:30px 0;
+    text-align:center;
+}
+
+.note-image img{
+
+    width:100%;
+    max-height:500px;
+    object-fit:contain;
+
+    border-radius:20px;
+
+    border:1px solid #E5E7EB;
+
+    background:white;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.3s;
+}
+
+.note-image img:hover{
+
+    transform:scale(1.01);
+
+}
+
+/* ===========================
+   TABS
+=========================== */
+
+.tabs{
+
+display:flex;
+
+gap:15px;
+
+margin-bottom:30px;
+
+flex-wrap:wrap;
+
+}
+
+.tab{
+
+padding:12px 22px;
+
+background:white;
+
+border-radius:12px;
+
+cursor:pointer;
+
+font-weight:700;
+
+border:1px solid #E5E7EB;
+
+transition:.3s;
+
+}
+
+.tab:hover{
+
+background:#ECFDF5;
+
+}
+
+.active-tab{
+
+background:#0F766E;
+
+color:white;
+
+}
+
+/* ===========================
+   CONTENT CARD
+=========================== */
+
+.content-card{
+
+background:white;
+
+border-radius:22px;
+
+padding:30px;
+
+border:1px solid #E5E7EB;
+
+box-shadow:0 15px 35px rgba(0,0,0,.05);
+
+margin-bottom:30px;
+
+}
+
+.content-card h2{
+
+margin-bottom:20px;
+
+color:#1E293B;
+
+}
+
+.content-card p{
+
+line-height:1.9;
+
+white-space:pre-wrap;
+
+color:#475569;
+
+}
+
+/* ===========================
+   FULL TEXT
+=========================== */
+
+.full-text{
+
+background:#FCFCFC;
+
+border-radius:16px;
+
+padding:20px;
+
+font-family:monospace;
+
+font-size:14px;
+
+border:1px solid #E5E7EB;
+
+max-height:600px;
+
+overflow:auto;
+
+}
+
+/* ===========================
+   GENERATE QUIZ
+=========================== */
+
+.quiz-empty{
+
+text-align:center;
+
+padding:60px;
+
+}
+
+.quiz-empty h2{
+
+margin:15px 0;
+
+}
+
+.generate-btn{
+
+padding:15px 30px;
+
+background:#0F766E;
+
+color:white;
+
+border:none;
+
+border-radius:14px;
+
+font-weight:700;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.generate-btn:hover{
+
+background:#115E59;
+
+}
+
+/* ===========================
+   QUIZ CARD
+=========================== */
+
+.question-card{
+
+background:white;
+
+padding:25px;
+
+margin-bottom:25px;
+
+border-radius:18px;
+
+border:1px solid #E5E7EB;
+
+box-shadow:0 8px 20px rgba(0,0,0,.04);
+
+}
+
+.question-card h3{
+
+margin-bottom:18px;
+
+color:#1E293B;
+
+}
+
+/* ===========================
+   OPTIONS
+=========================== */
+
+.option{
+
+padding:15px 18px;
+
+margin-bottom:12px;
+
+border-radius:12px;
+
+border:1px solid #D1D5DB;
+
+cursor:pointer;
+
+transition:.25s;
+
+background:white;
+
+}
+
+.option:hover{
+
+background:#F0FDFA;
+
+border-color:#0F766E;
+
+}
+
+.option.selected{
+
+background:#CCFBF1;
+
+border-color:#0F766E;
+
+}
+
+.option.correct{
+
+background:#DCFCE7;
+
+border-color:#22C55E;
+
+}
+
+.option.wrong{
+
+background:#FEE2E2;
+
+border-color:#EF4444;
+
+}
+
+/* ===========================
+   SCORE
+=========================== */
+
+.score-box{
+
+margin-bottom:30px;
+
+padding:20px;
+
+background:#ECFDF5;
+
+border-left:6px solid #0F766E;
+
+border-radius:14px;
+
+font-size:18px;
+
+font-weight:700;
+
+color:#0F766E;
+
+}
+
+/* ===========================
+   ACTION BUTTON
+=========================== */
+
+.action-btn{
+
+padding:15px 26px;
+
+background:#0F766E;
+
+color:white;
+
+border:none;
+
+border-radius:14px;
+
+cursor:pointer;
+
+font-weight:700;
+
+transition:.3s;
+
+}
+
+.action-btn:hover{
+
+background:#115E59;
+
+}
+
+.retry-btn{
+
+background:#64748B;
+
+}
+
+.retry-btn:hover{
+
+background:#475569;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.note-title h1{
+
+font-size:28px;
+
+}
+
+.tabs{
+
+justify-content:center;
+
+}
+
+.content-card{
+
+padding:20px;
+
+}
+
+.question-card{
+
+padding:18px;
+
+}
+
+}
